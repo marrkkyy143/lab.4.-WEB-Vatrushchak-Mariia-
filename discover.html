@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Discover - Analytics</title>
+</head>
+<body>
+
+<h1>Аналітика товарів</h1>
+
+<select id="chartSelector">
+    <option value="pie">Кругова</option>
+    <option value="bar">Гістограма</option>
+    <option value="line">Графік</option>
+</select>
+<div class="chart-box">
+    <canvas id="myChart"></canvas>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="products.js"></script>
+<script src="charts.js"></script>
+
+</body>
+</html>

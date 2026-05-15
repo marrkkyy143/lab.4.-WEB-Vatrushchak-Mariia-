@@ -1,0 +1,160 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Gibson Flying V 80s",
+      "price": 1900,
+      "type": "electric",
+      "img": "https://www.gibson.com/cdn/shop/files/DSVE25SBCH3_224650025_1_Body.png?v=1761764455",
+      "desc": "V-shaped mahogany body, mahogany neck with SlimTaper profile"
+    },
+    {
+      "id": "2",
+      "name": "Gibson Custom Les Paul Axcess Standard",
+      "price": 6000,
+      "type": "electric",
+      "img": "https://www.gibson.com/cdn/shop/files/LPXSPSL22878_1_Body.png?v=1766173356",
+      "desc": "Les Paul Axcess with Lemon Burst top"
+    },
+    {
+      "id": "3",
+      "name": "Gibson ES-335",
+      "price": 3500,
+      "type": "electric",
+      "img": "https://www.artiesmusic.com.au/assets/thumbL/8100277.png",
+      "desc": "Semi-hollow body, maple center block"
+    },
+    {
+      "id": "4",
+      "name": "Gibson Songwriter Recording Artist EC",
+      "price": 5000,
+      "type": "acoustic",
+      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYC4ffomYLSPkVtyjUFkc-W-ezp5lSJXyM8unNmilhgDJpd4j0",
+      "desc": "Solid rosewood body, Sitka spruce top"
+    },
+    {
+      "id": "5",
+      "name": "Gibson SG Supreme (Gold Hardware)",
+      "price": 3499,
+      "type": "electric",
+      "img": "https://images.prom.ua/6300811473_w300_h300_gibson-sg-supreme.jpg",
+      "desc": "Mahogany body, maple top, mahogany neck with a SlimTaper profile, compound radius, 24 fret ebony fretboard, mother-of-pearl inlays, gold hardware, Burstbucker pickups, hardshell case"
+    },
+    {
+      "id": "6",
+      "name": "Gibson SG Supreme (Blue)",
+      "price": 2499,
+      "type": "electric",
+      "img": "https://www.gibson.com/cdn/shop/files/SGSU25B9GH3_225850170_1_Body.png?v=1761764915",
+      "desc": "Mahogany body, maple top, mahogany neck with a SlimTaper profile, compound radius, 24 fret ebony fretboard, mother-of-pearl inlays, gold hardware, Burstbucker pickups, hardshell case"
+    },
+    {
+      "id": "7",
+      "name": "Gibson Explorer 80s White",
+      "price": 2399,
+      "type": "electric",
+      "img": "https://cdn11.bigcommerce.com/s-4hc0jwsnnq/images/stencil/original/products/20243/70176/372088-Gibson%20USA%2070s%20Explorer%20Classic%20White%202__88096.1764079072.jpg?c=1",
+      "desc": "Mahogany body, mahogany neck with a SlimTaper profile, rosewood fretboard with 22 medium jumbo frets and acrylic dot inlays, Grover tuners, 80s Tribute humbucking pickups, hardshell case"
+    },
+    {
+      "id": "8",
+      "name": "Gibson Mark Morton Les Paul Modern Quilt",
+      "price": 2999,
+      "type": "electric",
+      "img": "https://preview.redd.it/new-mark-morton-signature-v0-o8rsjlnvzdhg1.jpeg?width=640&crop=smart&auto=webp&s=05aa57499d82f8513eeff7eb662abdc447ad82bc",
+      "desc": "Mahogany body with Ultra Modern weight relief, AAA quilted maple top, mahogany neck with a SlimTaper profile and Modern Contoured Heel, ebony fretboard with compound radius, 22 medium jumbo frets, and mother of pearl trapezoid inlays, chrome hardware, Mark Morton signature pickups, Modern hardshell case"
+    },
+    {
+      "id": "9",
+      "name": "Gibson Explorer 80s Burst",
+      "price": 1399,
+      "type": "electric",
+      "img": "https://images.prom.ua/4631394999_w1280_h640_gibson-80s-explorer.jpg",
+      "desc": "Mahogany body, mahogany neck with a SlimTaper profile, rosewood fretboard with 22 medium jumbo frets and acrylic dot inlays, Grover tuners, 80s Tribute humbucking pickups, hardshell case"
+    },
+    {
+      "id": "10",
+      "name": "Gibson Custom 1942 Banner J-45 Reissue",
+      "price": 1200,
+      "type": "acoustic",
+      "img": "https://www.gibson.com/cdn/shop/files/RS4BULHDPSL1237_22505307_1_Body.png?v=1762885070",
+      "desc": "Slope-shoulder dreadnought acoustic guitar with a Historic neck profile and Murphy Lab Ultra Light Aging."
+    },
+    {
+      "id": "11",
+      "name": "Gibson Custom Hummingbird Standard",
+      "price": 2400,
+      "type": "acoustic",
+      "img": "https://www.gibson.com/cdn/shop/files/DTCSSHBCB_1_Body.webp?v=1744041861",
+      "desc": "Gibson Custom Select square-shoulder dreadnaught acoustic-electric guitar with gold hardware and custom Cobra Burst finish"
+    },
+    {
+      "id": "12",
+      "name": "Gibson Custom SJ-200 Light Aged",
+      "price": 3200,
+      "type": "acoustic",
+      "img": "https://www.gibson.com/cdn/shop/files/CSJB2057DNLA_1_Body.png?v=1756847540",
+      "desc": "AAA flamed maple back and sides, thermally aged Sitka spruce top, Murphy Lab Light Aging, 50s-style Lifton hardshell case"
+    }
+  ],
+  "users": [
+    {
+      "id": "admin-0",
+      "username": "admin",
+      "password": "123",
+      "role": "admin",
+      "email": "admin@gibson.com"
+    },
+    {
+      "id": "user-0",
+      "username": "testuser",
+      "password": "password123",
+      "role": "user",
+      "email": "user@example.com"
+    },
+    {
+      "username": "maria",
+      "email": "dfs@dfgf",
+      "password": "123456",
+      "role": "user",
+      "id": "GXWpQMW"
+    }
+  ],
+  "news": [
+    {
+      "id": "1",
+      "title": "Нова колекція Gibson 2026",
+      "text": "У магазин надійшли нові електрогітари Gibson Les Paul.",
+      "date": "07.05.2026",
+      "time": "14:30",
+      "important": true,
+      "image": "https://www.gibson.com/cdn/shop/files/Hero_desktop_Junior-15.jpg?v=1777568192&width=1920"
+    },
+    {
+      "id": "2",
+      "title": "Знижки на акустичні гітари",
+      "text": "До кінця тижня діє знижка 20% на всі акустичні моделі.",
+      "date": "07.05.2026",
+      "time": "12:10",
+      "important": false,
+      "image": "https://images.unsplash.com/photo-1511379938547-c1f69419868d"
+    },
+    {
+      "id": "3",
+      "title": "Нові педалі ефектів",
+      "text": "Gibson представили нові моделі педалей.",
+      "date": "05.05.2026",
+      "time": "16:20",
+      "important": false,
+      "image": "https://muztorg.ua/image/catalog/99993/%202022_news/12.07.2022/1_gibson_maestro_pedals.jpg"
+    }
+  ],
+  "ads": [
+    {
+      "id": "1",
+      "title": "Весняний розпродаж",
+      "text": "Знижки до 25% на окремі моделі."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

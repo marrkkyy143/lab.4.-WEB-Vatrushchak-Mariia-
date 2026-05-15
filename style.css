@@ -1,0 +1,474 @@
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}   
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0 auto;
+    padding: 0;
+    color: white;
+    font-size: large;
+    cursor: pointer;
+}
+
+.logo{
+    position: relative;
+    width: 100px;
+    height: 100px;
+    padding-top: 30px;
+    padding-left: 20px;
+}
+
+.icons {
+    width: 100px;
+    cursor: pointer;
+    display: flex;
+    gap: 10px;
+    margin: 20px;
+}
+body {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 30px;
+  font-style: normal;
+}
+ 
+.text_header {
+    margin-top:350px;
+    color: white;
+    font-size: larger;
+    padding: 20px;
+}
+.boxes {
+    display: flex;
+    gap: 20px; 
+}
+
+.box {
+    flex: 1; 
+    border-radius: 12px;
+    margin-top: 30px;
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+
+.box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo_content {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    text-align: left;
+}
+
+.box a {
+    font-size: 12px;
+    text-decoration: underline;
+    font-weight: bold;
+    text-transform: uppercase;	
+    color: white;
+}
+
+
+#closeBtn {
+    cursor: pointer;
+    font-size: 20px;
+    float: right;
+}
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 26px;
+    cursor: pointer;
+    color: #333;
+}
+
+.close:hover {
+    color: red;
+}
+.carousel img {
+    
+    object-fit: cover;
+    margin: 50px;
+}
+.products-sections {
+    background-image: url(https://i0.wp.com/geargods.net/wp-content/uploads/2026/03/260324_Thunderbird_MRK_34098.jpeg?resize=690,387&ssl=1);
+    padding: 40px;
+    background-repeat: no-repeat;   
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+.card {
+    box-shadow: 0 4px 10px rgba(1, 1, 0, 1);
+}
+#scrollTopBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+    z-index: 9999;
+
+    padding: 10px 15px;
+    font-size: 18px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.nav:hover {
+    background-color: white;
+}
+
+.nav:hover svg path {
+    fill: black;
+}
+
+.nav:hover li {
+    color: black;
+}
+.header {
+    background-image: url(https://www.gibson.com/cdn/shop/files/Hero_Desktop_Gibson_SongwriterRecordingArtist_MRK_Group_MCSSSCRAAN_008.jpg?v=1773069599&width=1920);
+       background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 750px;
+    
+}  
+
+.cart-panel {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 360px;
+    height: 100vh;
+    background: #111;
+    color: white;
+    padding: 20px;
+    transition: 0.3s ease;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.cart-panel.active {
+    right: 0;
+}
+
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    z-index: 999;
+}
+
+.cart-overlay.active {
+    display: block;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-header button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.cart-item {
+    border-bottom: 1px solid #333;
+    padding: 10px 0;
+}
+
+.cart-item input {
+    width: 60px;
+    margin-top: 5px;
+}
+
+.order-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background: white;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+.cart-panel {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 350px;
+    height: 100vh;
+    background: #111;
+    color: white;
+    padding: 20px;
+    transition: 0.3s ease;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.cart-panel.active {
+    right: 0;
+}
+
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    z-index: 999;
+}
+
+.cart-overlay.active {
+    display: block;
+}
+.cart-item {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    border-bottom: 1px solid #333;
+    padding: 10px 0;
+}
+
+.cart-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.remove-btn {
+    background: crimson;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin-top: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.remove-btn:hover {
+    background: darkred;
+}
+
+
+
+
+.news-layout{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* SIDEBAR */
+
+.news-sidebar{
+    width: 320px;
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 10px;
+    height: 100vh;
+    overflow-y: auto;
+    position: sticky;
+    top: 0;
+}
+
+.news-item{
+    padding: 12px;
+    margin-bottom: 10px;
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.news-item:hover{
+    background: #e6e6e6;
+}
+
+.news-item strong{
+    font-weight: bold;
+}
+
+.news-date{
+    font-size: 12px;
+    color: gray;
+    margin-top: 5px;
+}
+
+/* CENTRAL BLOCK */
+
+.news-content{
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.news-content img{
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+
+#newsLoadMoreBtn{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+#newsLoadMoreBtn:hover{
+    background: #333;
+}
+
+.chart-box {
+    width: 400px;
+    height: 400px;
+}
+
+.charts-section{
+    padding: 40px;
+    background: #f5f5f5;
+    border-radius: 15px;
+    margin-top: 40px;
+}
+
+.chart-container{
+    width: 100%;
+    max-width: 100px;
+    margin: auto;
+}
+
+#chartSelector{
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+.modal{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content{
+    background: #111;
+    color: white;
+    padding: 30px;
+    width: 400px;
+    border-radius: 15px;
+    position: relative;
+}
+
+.close-btn{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    cursor: pointer;
+    font-size: 28px;
+}
+
+.tabs{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tabs button{
+    flex: 1;
+    padding: 10px;
+    cursor: pointer;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input{
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+form button{
+    padding: 12px;
+    background: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+#loginMessage,
+#registerMessage{
+    font-size: 14px;
+}
+
+@media(max-width:600px){
+
+    .modal-content{
+        width: 90%;
+    }
+}
+@media(max-width:768px){
+
+    .news-layout{
+        flex-direction: column;
+    }
+
+    .news-sidebar{
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .news-content{
+        width: 100%;
+    }
+     .boxes {
+        flex-direction: column;
+    }
+
+}
+
+
